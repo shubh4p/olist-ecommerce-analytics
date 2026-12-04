@@ -15,13 +15,13 @@ End-to-end analytics pipeline built on the **Olist Brazilian E-Commerce Dataset*
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](Screenshot 2026-12-04 231705.png)
+![Executive Overview](Screenshot%202026-12-04%20231705.png)
 
 ### 2. Delivery Performance & Review Impact
-![Delivery & Reviews](images/02_delivery_reviews.png)
+![Delivery & Reviews](Screenshot%202026-12-04%20231643.png)
 
 ### 3. Customer RFM Segmentation
-![Customer RFM](images/03_customer_rfm.png)
+![Customer RFM](Screenshot%202026-12-04%20231736.png)
 
 ## How to Run
 1. Download the [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle.

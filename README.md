@@ -15,7 +15,7 @@ End-to-end analytics pipeline built on the **Olist Brazilian E-Commerce Dataset*
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Executive Overview](images/01_executive_overview.png)
+![Executive Overview](Screenshot 2026-12-04 231705.png)
 
 ### 2. Delivery Performance & Review Impact
 ![Delivery & Reviews](images/02_delivery_reviews.png)
